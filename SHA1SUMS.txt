@@ -1,0 +1,9 @@
+Forest of Beginnings (Super Famicom) - English translation v1.0 - checksums
+
+Your ROM before patching: Famicom Bunko - Hajimari no Mori (Japan) (NP), the No-Intro version, no header, 4,194,304 bytes
+CRC32  11DD3DA9
+SHA-1  3727710f65048757a56098f4c97ccd62ee0f6a2f
+
+After patching with HajimariNoMori-EN-v1.0.bps, 4,194,304 bytes
+CRC32  E942AFE5
+SHA-1  9a292dfdcb55ac706a33e3eb071dbcde8df6040b
